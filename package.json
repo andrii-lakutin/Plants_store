@@ -1,0 +1,22 @@
+{
+  "name": "ai-plant-shop",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@angular-eslint/eslint-plugin": "^19.3.0",
+    "@angular-eslint/eslint-plugin-template": "^19.3.0",
+    "@angular-eslint/template-parser": "^19.3.0",
+    "@eslint/js": "^9.22.0",
+    "angular-eslint": "^19.3.0",
+    "eslint": "^9.22.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-jest": "^28.11.0",
+    "prettier": "^3.5.0",
+    "typescript-eslint": "^8.27.0"
+  }
+}
